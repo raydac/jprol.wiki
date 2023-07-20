@@ -1,0 +1,1 @@
+(C) Igor A. Maznitsa (https://igormaznitsa.com)
