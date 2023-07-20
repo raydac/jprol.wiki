@@ -2,7 +2,7 @@
 
 I think everyone is familiar with the scene from the iconic movie "Terminator" (1984) where the Terminator searches for a possible response to the neighbor who keeps knocking. Take a look at how such behavior might be implemented in the present by supposing that we are developing terminator software.
 
-![Movie fragment](https://github.com/raydac/jprol/art/terminator_choice.gif)
+![Movie fragment](https://github.com/raydac/jprol/blob/master/art/terminator_choice.gif)
 
 It should be a fifth generation programming language, and since we are creating software for a terminator, I choose Prolog. To synthesize text messages, the Terminator needs a vast text base, and an LLM (long language model) engine is a good option in my opinion. I like GPT4ALL with the Hermes model because it can be launched locally on a laptop and has a REST interface that is compatible with OpenAI.
 
