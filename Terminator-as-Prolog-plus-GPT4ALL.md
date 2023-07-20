@@ -54,7 +54,7 @@ Let's pretend to be a terminator and submit a request with a description of the 
      nl,write('POSSIBLE RESPONSE:'),nl,print_resp(L),nl.
 ```
 
-We can use the expected six speech variants produced by the GPT4ALL Hermes model for speech synthesizers as a result, which is what we got. On my laptop, it generates tokens at a pace of roughly three per second, and the response time is about 81 seconds.
+We can use the expected six speech variants produced by the GPT4ALL Hermes model for speech synthesizers as a result, which is what we got. On my laptop, it generates tokens at a pace of roughly three per second, and the response time is about 90 seconds.
 ```
 POSSIBLE RESPONSE:
 > Stay away from me
